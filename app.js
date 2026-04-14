@@ -32,8 +32,8 @@ body.appendChild(text)
 //JS da html elementlariga style qo'shish
 const secondTitle = document.querySelector('#secondTitle')
 secondTitle.style.color = 'red';
-secondTitle.style.fontsize = 16 px
-secondTitle.style.
-secondTitle.style.
+secondTitle.style.fontsize = '16px';
+secondTitle.style.textAlign = "centr";
+secondTitle.style.fontFamily = 'system-ui'
 
 
